@@ -14,3 +14,10 @@ List of error codes for MQTT Server and Client.
 * 55014: Invalid UTF8 coding
 * 55015: Topic Name must not contain wildcards
 
+* 55040: Invalid use of null character in topic filter
+* 55041: Topic filter must be at least one character long
+* 55042: Encoded topic filter cannot be more than 65535 bytes long
+* 55043: Multi-Level Wildcard Character can only be used at the end of the topic filter
+* 55044: Multi-Level Wildcard Character can only be used on its own or after a level separator.
+
+
