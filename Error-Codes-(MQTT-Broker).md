@@ -19,5 +19,7 @@ List of error codes for MQTT Server and Client.
 * 55042: Encoded topic filter cannot be more than 65535 bytes long
 * 55043: Multi-Level Wildcard Character can only be used at the end of the topic filter
 * 55044: Multi-Level Wildcard Character can only be used on its own or after a level separator.
+* 55045: Single-Level Wildcard Character can only occupy a whole level.
+
 
 
