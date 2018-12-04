@@ -4,7 +4,7 @@ List of error codes for MQTT Server and Client.
 * 55001: Malformed Packet
 * 55002: 
 * 55003: Invalid Payload
-
+* 55004: Invalid Use of Reserved Bit 
 * 55008: SUBSCRIBE Packet must contain at least one topic filter.
 
 * 55010: Protocol Name must be "MQTT"
