@@ -19,7 +19,7 @@ In words, the events taking place in the distributed system can be described as:
 9. Client session routes the Publish packet to the Client's core engine
 10. Client releases application message and notifies the API call that the transaction is acknowledged
 
-Subscription handling (Parallel sequence of events):
+Subscription handling (Parallel sequence of events, started in step 6 of the previous list):
 1. Subscribers with a matched topic forward the application message to the subscribed clients
 2. Server session associated with the subscribed client forwards the packet through the established connection
 3. Subscribing Client session decodes the incoming binary data and formats into a Control Packet of type "Publish"
