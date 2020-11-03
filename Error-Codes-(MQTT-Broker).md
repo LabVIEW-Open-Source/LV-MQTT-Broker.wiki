@@ -24,6 +24,8 @@ List of error codes for MQTT Server and Client.
 * 55045: Single-Level Wildcard Character can only occupy a whole level.
 
 * 55100: Client is not started.
+* 55101: Client is already connected. [Warning]
+* 55102: Client is already disconnected. [Warning]
 
 
 
