@@ -26,6 +26,7 @@ List of error codes for MQTT Server and Client.
 * 55100: Client is not started.
 * 55101: Client is already connected. [Warning]
 * 55102: Client is already disconnected. [Warning]
+* 55103: Resource could not be accessed because a lock could not be established.
 
 
 
