@@ -17,3 +17,9 @@ https://github.com/francois-normandin/message-exchange-patterns/releases
 
 The full presentation is accessible from the LabVIEW Wiki:
 https://labviewwiki.org/wiki/NIWeek_2019/Message_Exchange_Patterns_and_Tools_for_Distributed_Systems
+
+
+# ISO Standards
+MQTT 3.1.1 is a publicly-available ISO standard ([ISO/IEC 20922:2016](https://standards.iso.org/ittf/PubliclyAvailableStandards/c069466_ISO_IEC_20922_2016(E).zip))
+
+
